@@ -57,3 +57,57 @@ Syntax:
 	<hr>
 	
 	<pre> </pre>
+	
+	<body style="background-color:powderblue;"> </body>
+	
+	<p style="font-size:160%;">Font Size 160%</p>
+	
+	<h1 style="font-family:verdana;">Verdana Font Family</h1>
+	
+	<p style="text-align:center;">Centered</p>
+	
+	<b> </b>
+	
+	<strong> </strong>
+	
+	<i> </i>
+	
+	<em> </em>
+	
+	<small> </small>
+	
+	<mark> </mark>
+	
+	<del> </del>
+	
+	<ins> </ins>
+	
+	<sub> </sub>
+	
+	<sup> </sup>
+	
+	<blockquote cite="http://..html"> </blockquote>
+	
+	<abbr title="World Health Organization">WHO</abbr>
+	
+	<cite> </cite>
+	
+	<address> </address>
+	
+	<q> </q>
+	
+	<bdo dir="rtl"> </bdo>
+	
+	<!-- This is a comment -->
+	
+	<h1 style="border: 2px solid Tomato;">Hello Tomato Border</h1>
+	
+	<h1 style="background-color:rgb(255, 91, 71);">RGB</h1>
+	
+	<h1 style="background-color:#ff6347;">Hex</h1>
+	
+	<h1 style="background-color:hsl(9, 100%, 64%);">HSL</h1>
+	
+	<h1 style="background-color:rgba(255, 99, 71, 0.5);">RGBA</h1>
+	
+	<h1 style="background-color:hsla(9, 100%, 64%, 0.5);">HSLA</h1>
