@@ -1,0 +1,59 @@
+Topic:
+	Hyper Text Markup Language (HTML)
+
+Browser:
+	Chrome , Edge , Firefox , Safari
+	
+Text Editor:
+	Notepad (PC) , TextEdit (Mac)
+	
+File name extension: 
+	index.htm or index.html
+
+Encoding:
+	UTF-8 
+	
+
+Syntax:
+
+	<tagname> </tagname>	
+
+
+	<!DOCTYPE html>			
+
+	<html> </html>			
+
+	<head> </head>			
+
+	<title> </title>		
+
+	<body> </body>			
+
+	<h1> </h1>				
+	<h2> </h2>
+	<h3> </h3>
+	<h4> </h4>
+	<h5> </h5>
+	<h6> </h6>
+	
+	<p> </p>				
+
+	<a href="https://www.w3schools.com">This is a link</a>		
+	
+	<br>
+	
+	<img src="img-girl.jpg">
+	<img src="img-girl.jpg" width="500" height="600">
+	<img src="img-typo.jpg" alt="Girl">
+	
+	<p style="color:red;">Red Paragraph</p>
+	
+	<html lang="en"> </html>
+	<html lang="en-US"> </html>
+	
+	<p title="John 'Shotgun' Nelson"> </p>
+	<p title='John "Shotgun" Nelson'> </p>
+	
+	<hr>
+	
+	<pre> </pre>
