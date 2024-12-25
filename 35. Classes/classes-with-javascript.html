@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<title>Classes with Javascript</title>
+		<style>
+
+		</style>
+	</head>
+	
+	<body>
+		<button onclick="myFunction()">Namamasko po!!! Ninong Ninang</button>
+		<br>
+		<div>
+			<h1 class="pantago">Ninong 1</h1>
+		</div>
+		
+		<div>
+			<h1 class="pantago">Ninang 2</h1>
+		</div>
+		
+		<div>
+			<h1 class="pantago">Ninong 3</h1>
+		</div>
+		
+		<p>Note: kahit anong element ay pwedeng lagyan ng class</p>
+		
+		<script>
+			function myFunction() {
+				var x = document.getElementsByClassName("pantago");
+					for (var i = 0; i < x.length; i++) {
+						x[i].style.display = "none";
+				}
+			}
+		</script>
+	</body>
+	
+</html>
