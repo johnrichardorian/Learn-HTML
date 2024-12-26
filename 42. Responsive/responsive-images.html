@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<title>Responsive Images</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</head>
+	
+	<body>
+		<p>Ito ang example nge responsive website, kaya ang gawin mo, ay paliitin or palakihin mo ang browser , upang makita mo ang pagbabago.</p>
+		<br>
+		<h2>Ang picture sa baba ay width na 100%</h2>
+		<img src="https://www.w3schools.com/html/img_girl.jpg" style="width:100%;">
+		<br>
+		<h2>Ang picture sa baba ay max-width na 100% at automatic na height</h2>
+		<img src="https://www.w3schools.com/html/img_girl.jpg" style="max-width:100%;height:auto;">
+		<br>
+		<h2>Ang picture naman ay nagbabago ng itsura, depende sa sukat ng screen resolution</h2>
+		<picture>
+			<source srcset="https://www.w3schools.com/html/img_smallflower.jpg" media="(max-width: 600px)">
+			<source srcset="https://www.w3schools.com/html/img_flowers.jpg" media="(max-width: 1500px)">
+			<source srcset="https://www.w3schools.com/html/flowers.jpg">
+			<img src="https://www.w3schools.com/html/img_flowers.jpg" alt="Flowers" style="width:auto;">
+		</picture>
+	</body>
+	
+</html>
